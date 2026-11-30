@@ -10,7 +10,7 @@ AMLA is a custom kernel for the Lenovo Tab 4 10 (TB-X304L). This branch
 | Device | Lenovo Tab 4 10 **TB-X304L** |
 | SoC | Qualcomm MSM8917 |
 | Architecture | ARM64 (aarch64) |
-| Android | 10 |
+| Android | 10/11 |
 | Kernel base | Linux 3.18.140 (Qualcomm/CAF downstream) |
 | Device tree | `tbx304-msm8917-pmi8937-qrd-sku5` |
 
