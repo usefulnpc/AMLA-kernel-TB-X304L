@@ -1,4 +1,5 @@
-<img width="1280" height="720" alt="Amla Kernel Dark" src="https://github.com/user-attachments/assets/27c9f061-f830-47fe-8f0b-3d7b38987ea8" />
+<img width="1280" height="720" alt="Amla Kernel Dark" src="https://github.com/user-attachments/assets/3b5dc357-8118-4015-b1c2-5724244695d9" />
+
 <img width="1280" height="720" alt="Amla Kernel" src="https://github.com/user-attachments/assets/8f2adb20-efeb-40d9-9d39-35ee451cd20d" />
 
 
