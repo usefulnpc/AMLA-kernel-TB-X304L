@@ -1,3 +1,4 @@
+![Uploading 01-Add a heading.png…]()
 # AMLA Kernel — Lenovo Tab 4 10 (TB-X304L)
 
 AMLA is a custom kernel for the Lenovo Tab 4 10 (TB-X304L). This branch
