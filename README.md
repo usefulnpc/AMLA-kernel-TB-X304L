@@ -1,4 +1,5 @@
-<img width="1280" height="720" alt="Amla Kernel" src="https://github.com/user-attachments/assets/4a0d2dc6-9c99-4136-aa72-d00300b705c8" />
+<img width="1280" height="720" alt="Amla Kernel" src="https://github.com/user-attachments/assets/8f2adb20-efeb-40d9-9d39-35ee451cd20d" />
+
 
 # AMLA Kernel — Lenovo Tab 4 10 (TB-X304L)
 
