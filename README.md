@@ -91,6 +91,6 @@ make O=out ARCH=arm64 \
 
 ## License and attribution
 
-- Released under GPL-2.0; see `COPYING`.
+- Released under GPL-3.0.
 - Upstream Linux, CAF, and all existing copyright/attribution notices are
   preserved.
